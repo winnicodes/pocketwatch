@@ -42,15 +42,9 @@ Start the timer with one click. Send the PDF to the client. All data stays on yo
 
 <a href="docs/gallery-export.png"><img src="docs/gallery-export.png" alt="Export: the PDF and CSV dialog on the desktop and on a phone"></a>
 
-<details>
-<summary><h3>Show more: Edit and Settings</h3></summary>
-<br>
-
 <a href="docs/gallery-edit.png"><img src="docs/gallery-edit.png" alt="Edit: the Edit Entry dialog on the desktop and on a phone"></a>
 
 <a href="docs/gallery-settings.png"><img src="docs/gallery-settings.png" alt="Settings: name for the PDF, language, time format and rounding"></a>
-
-</details>
 
 ## Installation
 
