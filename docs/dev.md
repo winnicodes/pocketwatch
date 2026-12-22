@@ -37,6 +37,7 @@ pocketwatch/
 ├── docs/                   # published with GitHub Pages
 │   ├── index.html          # single-file demo (npm run standalone)
 │   ├── dev.md              # this document
+│   ├── icons/              # feature icons for the README (Lucide)
 │   └── *.png               # screenshots for the README
 │
 ├── dev/                    # start.ps1 / stop.ps1 (Docker helpers for Windows)

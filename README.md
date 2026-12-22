@@ -1,28 +1,23 @@
 <div align="center">
 
-<img src="webapp/public/pocketwatch.svg" width="64" alt="">
+<a href="https://winnicodes.github.io/pocketwatch/"><img src="docs/hero.png" alt="pocketwatch: time tracking made simple. The running timer and the history on the desktop, the history on a phone"></a>
 
 # pocketwatch
 
 Minimal time tracking.<br>
 Start the timer with one click. Send the PDF to the client. All data stays on your machine.
 
-[Live demo](https://winnicodes.github.io/pocketwatch/) · [Installation](#installation) · [Development](docs/dev.md)
+**[Live demo](https://winnicodes.github.io/pocketwatch/)** · [Features](#features) · [Installation](#installation) · [Development](docs/dev.md)
 
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&logo=docker&logoColor=white) ![Self-hosted](https://img.shields.io/badge/self--hosted-yes-f5c065?style=flat-square) ![License MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 </div>
 
-<br>
-
-<img src="docs/desktop-overview.png" alt="pocketwatch on the desktop: the running timer on the left, the history grouped by day on the right">
-
 ## Why pocketwatch?
 
 - **Your data stays yours.** Two JSON files on your disk. No account, no subscription, no tracking, no cloud.
-- **Fast.** No database, no loading spinner. Start and stop are one click. The timer continues after a reload.
+- **Fast.** No database, no loading spinner. Start and stop are one click.
 - **Ready to invoice.** PDF report with your name on it, or CSV for your spreadsheet.
-- **Desktop and phone.** Two columns on a large screen, one view at a time on a phone.
 - **One container.** `docker compose up -d` – runs on a NAS or a laptop.
 
 > [!TIP]
@@ -30,41 +25,38 @@ Start the timer with one click. Send the PDF to the client. All data stays on yo
 
 ## Features
 
-| | |
-|---|---|
-| **Track** – client list, most recent first; timer to the second; edit the activity while it runs; totals for today and this week; notice after 8 hours. | **History** – search client and activity; grouped by day with a sticky day heading; long text expands with *more*; total of the selection in the footer. |
-| <img src="docs/desktop-idle.png" alt="The Track view with the client list and the Clock In button"> | <img src="docs/desktop-search.png" alt="The history filtered by a search for Gutenberg"> |
-| **Period** – Day, Week, Month or Year, with arrows to step back and forth. **All** shows the full history. | **Edit** – start and end with date and time; duration updates immediately; keyboard-friendly pickers; an end before the start is rejected; delete asks first. |
-| <img src="docs/desktop-period.png" alt="The history filtered to the current week with the period selector"> | <img src="docs/desktop-edit.png" alt="The Edit Entry dialog with date, time and duration"> |
-| **Export** – PDF with your name and page numbers, or CSV (semicolons, BOM for Excel). Current view, a standard period or a date range; newest first; optionally times only. | **Settings** – name for the PDF; German or English; 12 or 24 hours; sticky day heading; long-timer reminder; round times to 1–60 minutes. |
-| <img src="docs/desktop-export.png" alt="The Export dialog with the PDF and CSV cards and the period selector"> | <img src="docs/desktop-settings.png" alt="Settings with rounding switched on and the interval control"> |
+| Feature | What it does |
+|:-:|---|
+| <img src="docs/icons/track.svg" width="24" height="24" alt=""><br>**Track** | Timer to the second that continues after a reload. Client list with the most recent first. Edit the activity while the timer runs. Totals for today and this week, and a notice after 8 hours. |
+| <img src="docs/icons/history.svg" width="24" height="24" alt=""><br>**History** | Search client and activity. Entries are grouped by day, with the total of the selection in the footer. |
+| <img src="docs/icons/period.svg" width="24" height="24" alt=""><br>**Period** | Day, Week, Month or Year, with arrows to step back and forth. **All** shows the full history. |
+| <img src="docs/icons/edit.svg" width="24" height="24" alt=""><br>**Edit** | Change start and end with date and time; the duration updates immediately. An end before the start is rejected, and delete asks first. |
+| <img src="docs/icons/export.svg" width="24" height="24" alt=""><br>**Export** | PDF with your name and page numbers, or CSV (semicolons, BOM for Excel). Export the current view, a standard period or a date range, optionally times only. |
+| <img src="docs/icons/settings.svg" width="24" height="24" alt=""><br>**Settings** | Name for the PDF, German or English, 12 or 24 hours, sticky day heading, long-timer reminder. Round times to 1–60 minutes. |
+| <img src="docs/icons/devices.svg" width="24" height="24" alt=""><br>**Desktop and phone** | Two columns on a large screen, one view at a time on a phone. With “Add to Home Screen” it opens without a browser bar. |
+| <img src="docs/icons/privacy.svg" width="24" height="24" alt=""><br>**Private** | No analytics, no external fonts, no external API. pocketwatch loads nothing from outside. |
+
+## Screenshots
+
+<a href="docs/gallery-responsive.png"><img src="docs/gallery-responsive.png" alt="Desktop and phone: two columns on a big screen, one view at a time on a phone"></a>
+
+<a href="docs/gallery-export.png"><img src="docs/gallery-export.png" alt="Export: the PDF and CSV dialog on the desktop and on a phone"></a>
 
 <details>
-<summary><b>On the phone</b></summary>
+<summary><h3>Show more: Edit and Settings</h3></summary>
 <br>
 
-Below 1024 px the app shows one view at a time. Search, filter and export move into the header, table rows become cards and dialogs fill the screen. With “Add to Home Screen” pocketwatch opens without a browser bar.
+<a href="docs/gallery-edit.png"><img src="docs/gallery-edit.png" alt="Edit: the Edit Entry dialog on the desktop and on a phone"></a>
 
-<table>
-<tr>
-<td width="25%"><img src="docs/mobile-track.png" alt="The Track view on a phone"></td>
-<td width="25%"><img src="docs/mobile-history.png" alt="The history as cards"></td>
-<td width="25%"><img src="docs/mobile-drawer.png" alt="The navigation drawer"></td>
-<td width="25%"><img src="docs/mobile-filter.png" alt="The period filter on a phone"></td>
-</tr>
-<tr>
-<td><img src="docs/mobile-edit.png" alt="Edit on the full screen"></td>
-<td><img src="docs/mobile-export.png" alt="Export on the full screen"></td>
-<td><img src="docs/mobile-settings.png" alt="Settings on a phone"></td>
-<td></td>
-</tr>
-</table>
+<a href="docs/gallery-settings.png"><img src="docs/gallery-settings.png" alt="Settings: name for the PDF, language, time format and rounding"></a>
 
 </details>
 
 ## Installation
 
-The image is on the GitHub Container Registry. No build, no Node.js on the host.
+The image is on the GitHub Container Registry. It is built for `linux/amd64`. No build, no Node.js on the host.
+
+### Docker
 
 ```bash
 docker run -d --name pocketwatch -p 8080:80 \
@@ -72,19 +64,25 @@ docker run -d --name pocketwatch -p 8080:80 \
   ghcr.io/winnicodes/pocketwatch:latest
 ```
 
-Open <http://localhost:8080>. Or put [docker-compose.yaml](docker-compose.yaml) in an empty folder and run `docker compose up -d`.
+Open <http://localhost:8080>.
 
-Pin a version tag (e.g. `ghcr.io/winnicodes/pocketwatch:1.2.0`) if you want to control when you update.
+### Docker Compose
 
-**Update**
+Put [docker-compose.yaml](docker-compose.yaml) in an empty folder and run:
+
+```bash
+docker compose up -d
+```
+
+To update:
 
 ```bash
 docker compose pull && docker compose up -d
 ```
 
-<details>
-<summary><b>Unraid</b></summary>
-<br>
+Pin a version tag (e.g. `ghcr.io/winnicodes/pocketwatch:1.2.0`) if you want to control when you update.
+
+### Unraid
 
 pocketwatch is in **Community Applications**: *Apps* → search `pocketwatch` → *Install*. The defaults are correct:
 
@@ -95,16 +93,15 @@ pocketwatch is in **Community Applications**: *Apps* → search `pocketwatch` �
 
 Update via *Docker → Check for Updates → Apply*. PUID/PGID are not needed; the container fixes the owner of the appdata folder at start.
 
-Without Community Applications: *Docker → Add Container* with repository `ghcr.io/winnicodes/pocketwatch:latest` and the port and path above. The image is `linux/amd64`.
-
-</details>
+Without Community Applications: *Docker → Add Container* with repository `ghcr.io/winnicodes/pocketwatch:latest` and the port and path above.
 
 ## Data and privacy
 
 All data lives in the mounted `data/` folder:
 
-- `times.json` – the time entries
-- `config.json` – the settings
+<img src="docs/icons/track.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; `times.json` – the time entries
+
+<img src="docs/icons/settings.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; `config.json` – the settings
 
 Writes go to a temporary file that is then renamed, so an interrupted write cannot damage your data. To back up, copy the folder.
 
@@ -115,9 +112,11 @@ pocketwatch sends nothing and loads nothing from outside: no analytics, no exter
 
 ## Upcoming features
 
-- Desktop client and Android app
-- Themes
-- Multiple profiles
+<img src="docs/icons/clients.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; Desktop client and Android app
+
+<img src="docs/icons/themes.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; Themes
+
+<img src="docs/icons/profiles.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; Multiple profiles
 
 ## Development
 
@@ -125,8 +124,9 @@ Architecture, build, project layout, tech stack and release: see [docs/dev.md](d
 
 ## Support
 
-Problems and feature requests: [GitHub Issues](../../issues).
-If pocketwatch saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/winnicodes).
+<img src="docs/icons/issues.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; Problems and feature requests: [GitHub Issues](../../issues).
+
+<img src="docs/icons/coffee.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; If pocketwatch saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/winnicodes).
 
 ## License
 
